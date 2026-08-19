@@ -1,68 +1,109 @@
-# 👋 Olá! Eu sou a Beatriz Almeida
+<div align="center">
 
-🎓 Estudante de Ciência da Computação  
-📊 Foco em Análise de Dados e futura especialização em Ciência de Dados  
-💼 Estagiária de Field Services  
+<img src="assets/storm.webp" width="100%" alt="Storm">
 
----
+# ⚡ Beatriz Almeida
 
-## 👩‍💻 Sobre mim
+### 🎓 Computer Science Student · 📊 Data Enthusiast · 💻 Aspiring Data Scientist
 
-Sou estudante da área de tecnologia com foco em Dados.  
-Atualmente desenvolvo minha base técnica por meio de projetos práticos utilizando **Python, SQL e análise de dados**.
+**Turning data into insights and problems into solutions.**
 
-Tenho perfil analítico, gosto de identificar padrões, organizar informações e transformar dados em insights que apoiem decisões.
+</div>
 
 ---
 
-## 🛠️ Tecnologias
+## ⚡ About Me
 
-### 🗄️ SQL
-- Consultas em bancos de dados relacionais  
-- Uso de JOINs, subqueries e funções agregadas  
-- Agrupamentos e filtros para análise de dados  
-- Extração e organização de informações para suporte à decisão  
+I'm a **Computer Science student** building my career in the **Data field**.
+
+I'm currently developing my technical foundation through hands-on projects involving **Python, SQL, and Data Analysis**, focusing not only on working with data, but also on understanding how to transform it into meaningful insights that can support decision-making.
+
+I'm also currently working as a **Field Services Intern**, where I continue to develop my technical and problem-solving skills while gaining experience with IT infrastructure.
+
+🎯 **Career goal:** Become a **Data Scientist**.
+
+---
+
+## 🛠️ Technologies & Skills
 
 ### 🐍 Python
-- Lógica de programação e manipulação de estruturas de dados  
-- Automação de tarefas simples  
-- Processamento e organização de dados  
+
+* Programming logic
+* Data structures
+* Data manipulation
+* Task automation
+
+### 🗄️ SQL
+
+* Relational databases
+* `JOINs`
+* Subqueries
+* Aggregate functions
+* `GROUP BY`
+* Filtering and data analysis
+* Data extraction and organization
 
 ### 📊 Pandas
-- Limpeza e tratamento de dados  
-- Análise Exploratória de Dados (EDA)  
-- Manipulação de DataFrames (filtros, `groupby`, agregações)  
-- Transformação de dados para análise  
+
+* Data cleaning and preprocessing
+* Exploratory Data Analysis (EDA)
+* DataFrame manipulation
+* `groupby`
+* Aggregations
+* Data transformation
 
 ### 📈 Matplotlib
-- Criação de gráficos de barra, linha, histograma e pizza  
-- Organização e personalização básica de visualizações  
-- Representação visual de padrões e tendências nos dados  
+
+* Bar charts
+* Line charts
+* Histograms
+* Pie charts
+* Data visualization
+* Identifying patterns and trends
 
 ### 📑 Excel
-- Organização e estruturação de dados  
-- Uso de fórmulas para análise básica  
-- Construção de planilhas para controle e acompanhamento  
 
-### 🔧 Git
-- Versionamento de código  
-- Organização e documentação de projetos no GitHub  
+* Data organization
+* Formulas
+* Basic data analysis
+* Spreadsheet management
 
----
+### 🔧 Git & GitHub
 
-## 📂 Projetos
-
-Confira meus projetos práticos desenvolvidos com foco em análise de dados:
-
-🔗 https://github.com/beatrizgba/Projetos
+* Version control
+* Repository organization
+* Project documentation
+* Collaboration and version tracking
 
 ---
 
-## 📫 Contato
+## 🔗 Projects Repository
 
-📧 beatrizgbalmeida@gmail.com  
-📱 (11) 98268-6327  
+<div align="center">
+
+👉 **[Explore my projects](https://github.com/beatrizgba/Projetos)**
+
+</div>
+
 
 ---
 
-⭐ Sempre buscando evoluir na área de Dados e construir soluções orientadas por informação.
+## 📫 Contact
+
+<div align="center">
+
+📧 **[beatrizgbalmeida@gmail.com](mailto:beatrizgbalmeida@gmail.com)**
+
+💻 **[GitHub](https://github.com/beatrizgba)**
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ "The weather changes. So do I."
+
+**Always learning. Always evolving.**
+
+</div>
