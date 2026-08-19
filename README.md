@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/storm.webp" width="100%" alt="Storm">
+<img src="Storm_Vol_5_7_Textless.webp" width="100%" alt="Storm">
 
 # ⚡ Beatriz Almeida
 
