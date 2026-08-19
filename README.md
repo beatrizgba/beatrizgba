@@ -1,73 +1,91 @@
 <div align="center">
 
-<img src="Storm_Vol_5_7_Textless.webp" width="100%" alt="Storm">
+<img src="Storm_Vol_5_7_Textless.webp" width="100%" alt="Storm - Ororo Munroe">
 
-# ⚡ Beatriz Almeida — Data Scientist em formação
+# ⚡ Beatriz Almeida — Data Scientist in Motion
 
-### 🎓 Estudante de Ciência da Computação · 📊 Apaixonada por Dados · 💻 Futuro(a) Data Scientist
+### 🎓 Computer Science Student · 📊 Data Driven · 💻 Aspiring Data Scientist
 
-Transformando dados em insights — e problemas em soluções — com curiosidade e energia.
-
-</div>
-
----
-
-## 🌩️ Sobre mim
-
-Sou estudante de Ciência da Computação com foco na área de Dados. Gosto de investigar padrões, automatizar processos e contar histórias através de visualizações. Atualmente trabalho como Field Services Intern, onde aprimoro habilidades técnicas e resolução de problemas.
-
-🎯 Objetivo de carreira: tornar-me Data Scientist.
-
----
-
-## 🧭 Habilidades principais
-
-- Python: lógica, manipulação de dados, automações  
-- SQL: modelagem relacional, JOINs, agregações, subqueries  
-- Pandas: limpeza, EDA, transformações e agregações  
-- Visualização: Matplotlib (e afins) para contar histórias com gráficos  
-- Excel: organização de dados e análises rápidas  
-- Git & GitHub: versionamento, documentação e colaboração
-
----
-
-## 🛠️ Ferramentas que uso
-
-- Python, Pandas, NumPy  
-- SQL (MySQL / PostgreSQL)  
-- Matplotlib / Seaborn / Plotly  
-- Excel / Google Sheets  
-- Git & GitHub
-
----
-
-## 💼 Projetos
-
-<div align="center">
-
-👉 **[Explorar meus projetos](https://github.com/beatrizgba/Projetos)**
-
-</div>
-
-(Destaque um projeto com um curto resumo e link: ex. análise de vendas, predição, visualização interativa.)
-
----
-
-## 📫 Contato
-
-<div align="center">
-
-📧 beatrizgbalmeida@gmail.com  
-💻 [GitHub — beatrizgba](https://github.com/beatrizgba)
+*Commanding data like a storm — turning chaos into clarity, patterns into power.*
 
 </div>
 
 ---
 
+## 🌩️ About Me
+
+I'm a Computer Science student with a passion for data science. Like Storm commanding the elements, I thrive on uncovering hidden patterns, automating complex processes, and crafting compelling visual narratives from raw data.
+
+My mission: transform information into actionable insights and solve real-world problems with curiosity, precision, and unstoppable energy.
+
+🎯 **Career Goal:** Become a Data Scientist who makes an impact.
+
+---
+
+## ⚡ Core Competencies
+
+**Data & Analysis**
+- Python: data structures, manipulation, automation & scripting
+- SQL: relational modeling, JOINs, aggregations, advanced queries
+- Pandas & NumPy: data cleaning, EDA, transformations, feature engineering
+- Excel / Google Sheets: quick analytics and data organization
+
+**Visualization & Communication**
+- Matplotlib, Seaborn, Plotly: telling stories through data
+- Dashboard design: turning metrics into meaning
+
+**Development & Collaboration**
+- Git & GitHub: version control, documentation, teamwork
+- Problem-solving: breaking down complexity into solutions
+
+---
+
+## 🛠️ Tech Stack
+
+```
+Languages:    Python, SQL
+Libraries:    Pandas, NumPy, Matplotlib, Seaborn, Plotly
+Databases:    MySQL, PostgreSQL
+Tools:        Excel, Git, GitHub, Jupyter Notebooks
+Platforms:    Google Sheets, Google Colab
+```
+
+---
+
+## 💼 Featured Projects
+
 <div align="center">
 
-### ⚡ "O clima muda. Eu também."
+📂 **[Explore All My Projects](https://github.com/beatrizgba/Projetos)**
 
-Sempre aprendendo. Sempre evoluindo.
+*Data analysis | Predictive modeling | Interactive visualizations | Data engineering*
+
+</div>
+
+---
+
+## 🌟 Philosophy
+
+> **"The weather changes. So do I."**
+
+Every dataset tells a story. Every challenge is an opportunity to evolve. I'm committed to continuous learning, clean code, and using data as a force for good.
+
+---
+
+## 📫 Get In Touch
+
+<div align="center">
+
+📧 **[beatrizgbalmeida@gmail.com](mailto:beatrizgbalmeida@gmail.com)**  
+💻 **[GitHub — @beatrizgba](https://github.com/beatrizgba)**  
+🔗 **[Let's Connect](#)**
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ Ready to turn data into impact.
 
 </div>
