@@ -58,7 +58,6 @@ Platforms:    Google Sheets, Google Colab
 
 📂 **[Explore All My Projects](https://github.com/beatrizgba/Projetos)**
 
-*Data analysis | Predictive modeling | Interactive visualizations | Data engineering*
 
 </div>
 
