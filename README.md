@@ -2,99 +2,63 @@
 
 <img src="Storm_Vol_5_7_Textless.webp" width="100%" alt="Storm">
 
-# ⚡ Beatriz Almeida
+# ⚡ Beatriz Almeida — Data Scientist em formação
 
-### 🎓 Computer Science Student · 📊 Data Enthusiast · 💻 Aspiring Data Scientist
+### 🎓 Estudante de Ciência da Computação · 📊 Apaixonada por Dados · 💻 Futuro(a) Data Scientist
 
-**Turning data into insights and problems into solutions.**
-
-</div>
-
----
-
-## ⚡ About Me
-
-I'm a **Computer Science student** building my career in the **Data field**.
-
-I'm currently developing my technical foundation through hands-on projects involving **Python, SQL, and Data Analysis**, focusing not only on working with data, but also on understanding how to transform it into meaningful insights that can support decision-making.
-
-I'm also currently working as a **Field Services Intern**, where I continue to develop my technical and problem-solving skills while gaining experience with IT infrastructure.
-
-🎯 **Career goal:** Become a **Data Scientist**.
-
----
-
-## 🛠️ Technologies & Skills
-
-### 🐍 Python
-
-* Programming logic
-* Data structures
-* Data manipulation
-* Task automation
-
-### 🗄️ SQL
-
-* Relational databases
-* `JOINs`
-* Subqueries
-* Aggregate functions
-* `GROUP BY`
-* Filtering and data analysis
-* Data extraction and organization
-
-### 📊 Pandas
-
-* Data cleaning and preprocessing
-* Exploratory Data Analysis (EDA)
-* DataFrame manipulation
-* `groupby`
-* Aggregations
-* Data transformation
-
-### 📈 Matplotlib
-
-* Bar charts
-* Line charts
-* Histograms
-* Pie charts
-* Data visualization
-* Identifying patterns and trends
-
-### 📑 Excel
-
-* Data organization
-* Formulas
-* Basic data analysis
-* Spreadsheet management
-
-### 🔧 Git & GitHub
-
-* Version control
-* Repository organization
-* Project documentation
-* Collaboration and version tracking
-
----
-
-## 🔗 Projects Repository
-
-<div align="center">
-
-👉 **[Explore my projects](https://github.com/beatrizgba/Projetos)**
+Transformando dados em insights — e problemas em soluções — com curiosidade e energia.
 
 </div>
 
+---
+
+## 🌩️ Sobre mim
+
+Sou estudante de Ciência da Computação com foco na área de Dados. Gosto de investigar padrões, automatizar processos e contar histórias através de visualizações. Atualmente trabalho como Field Services Intern, onde aprimoro habilidades técnicas e resolução de problemas.
+
+🎯 Objetivo de carreira: tornar-me Data Scientist.
 
 ---
 
-## 📫 Contact
+## 🧭 Habilidades principais
+
+- Python: lógica, manipulação de dados, automações  
+- SQL: modelagem relacional, JOINs, agregações, subqueries  
+- Pandas: limpeza, EDA, transformações e agregações  
+- Visualização: Matplotlib (e afins) para contar histórias com gráficos  
+- Excel: organização de dados e análises rápidas  
+- Git & GitHub: versionamento, documentação e colaboração
+
+---
+
+## 🛠️ Ferramentas que uso
+
+- Python, Pandas, NumPy  
+- SQL (MySQL / PostgreSQL)  
+- Matplotlib / Seaborn / Plotly  
+- Excel / Google Sheets  
+- Git & GitHub
+
+---
+
+## 💼 Projetos
 
 <div align="center">
 
-📧 **[beatrizgbalmeida@gmail.com](mailto:beatrizgbalmeida@gmail.com)**
+👉 **[Explorar meus projetos](https://github.com/beatrizgba/Projetos)**
 
-💻 **[GitHub](https://github.com/beatrizgba)**
+</div>
+
+(Destaque um projeto com um curto resumo e link: ex. análise de vendas, predição, visualização interativa.)
+
+---
+
+## 📫 Contato
+
+<div align="center">
+
+📧 beatrizgbalmeida@gmail.com  
+💻 [GitHub — beatrizgba](https://github.com/beatrizgba)
 
 </div>
 
@@ -102,8 +66,8 @@ I'm also currently working as a **Field Services Intern**, where I continue to d
 
 <div align="center">
 
-### ⚡ "The weather changes. So do I."
+### ⚡ "O clima muda. Eu também."
 
-**Always learning. Always evolving.**
+Sempre aprendendo. Sempre evoluindo.
 
 </div>
