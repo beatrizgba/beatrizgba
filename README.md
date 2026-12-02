@@ -6,6 +6,7 @@
 
 I turn raw data into clear answers with Python, SQL and visualization.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-beatrizgbalmeida-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beatrizgbalmeida/)
 [![Email](https://img.shields.io/badge/Email-beatrizgbalmeida%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:beatrizgbalmeida@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-beatrizgba-181717?style=flat&logo=github&logoColor=white)](https://github.com/beatrizgba)
 ![Open to work](https://img.shields.io/badge/Open%20to-Data%20Analyst%20%7C%20BI%20%7C%20Data%20Science%20internships-2EA44F?style=flat)
@@ -81,4 +82,5 @@ I care about asking the right business question first and explaining results in 
 
 I'm open to opportunities as a **Data Analyst, BI Analyst or Data Science intern**. Feel free to reach out:
 
+💼 **[LinkedIn](https://www.linkedin.com/in/beatrizgbalmeida/)**  
 📧 **[beatrizgbalmeida@gmail.com](mailto:beatrizgbalmeida@gmail.com)**
