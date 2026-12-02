@@ -16,7 +16,7 @@ I turn raw data into clear answers with Python, SQL and visualization.
 
 ## 🙋‍♀️ About Me
 
-I'm a **Computer Science student** and a **Field Services intern at a data center**, where I work close to the infrastructure that keeps data running. I'm now moving into the data field itself: my goal is a first role as a **Data Analyst, Data Scientist or any role related**, and, in the long run, to become a **Data Scientist** working with statistics and machine learning.
+I'm a **Computer Science student** and a **Field Services intern at a data center**, where I work close to the infrastructure that keeps data running. I'm now moving into the data field itself: my goal is a first role as a **Data Analyst, Data Science intern or any role related**, and, in the long run, to become a **Data Scientist** working with statistics and machine learning.
 
 What I bring:
 
