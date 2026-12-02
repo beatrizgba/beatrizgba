@@ -36,7 +36,7 @@ I care about asking the right business question first and explaining results in 
 |---|---|---|
 | **[Data Jobs Salary Dashboard](https://github.com/beatrizgba/imersao_dados_alura)** · [🔗 live app](https://projeto-dados-alura.streamlit.app/) | Cleaned 133k salary records for data jobs (2020–2025) and built an interactive dashboard with filters, KPIs and a world map of salaries. | Python · Pandas · Plotly · Streamlit |
 | **[Laptop Market Analysis](https://github.com/beatrizgba/Laptop-Market-Analysis)** | EDA of 200 laptops from 11 brands: price distribution, brand positioning and how RAM, CPU and performance tier relate to price, including a data quality review. | Python · Pandas · Matplotlib |
-| **[São Paulo FC — 2025 Season](https://github.com/beatrizgba/Analise-do-SPFC-2025)** | Cleaned and analyzed all 38 Brasileirão matches: home vs away performance, toughest opponents, points progression and the impact of the coaching change. | Python · Pandas · Plotly · Streamlit |
+| **[São Paulo FC — 2025 Season](https://github.com/beatrizgba/Analise-do-SPFC-2025)** · [🔗 live app](https://spfc-estatisticas.streamlit.app/) | Cleaned and analyzed all 38 Brasileirão matches: home vs away performance, toughest opponents, points progression and the impact of the coaching change. | Python · Pandas · Plotly · Streamlit |
 | **[SQL & Python Mini Projects](https://github.com/beatrizgba/Projetos)** | Data cleaning of a tech layoffs dataset in MySQL (CTEs, window functions, self-joins) and a restaurant orders analysis, plus small Python programs. | MySQL · Python |
 
 ## 💻 Software Engineering Projects
